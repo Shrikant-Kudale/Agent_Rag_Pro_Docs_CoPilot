@@ -1,0 +1,19 @@
+AgentRAG-Pro bundles text excerpts (passages) from the following open-source documentation. Each remains under its original licence; full texts are in data/licenses/.
+
+| Repository | Commit | Licence | Passages |
+|---|---|---|---|
+| huggingface/transformers | `228fb4590c` | Apache-2.0 | 2493 |
+| huggingface/course | `8b893f0ede` | Apache-2.0 | 885 |
+| huggingface/peft | `4461435226` | Apache-2.0 | 354 |
+| huggingface/trl | `ea6372eeb3` | Apache-2.0 | 480 |
+| scikit-learn/scikit-learn | `d42ef12739` | BSD-3-Clause | 744 |
+| microsoft/ML-For-Beginners | `05bede7b2a` | MIT | 433 |
+| pytorch/tutorials | `5277794075` | BSD-3-Clause | 241 |
+| microsoft/AI-For-Beginners | `fa365c0942` | MIT | 240 |
+| DLR-RM/stable-baselines3 | `928637704b` | MIT | 147 |
+| Farama-Foundation/Gymnasium | `87e6a07ddd` | MIT | 95 |
+| microsoft/generative-ai-for-beginners | `0402ad36af` | MIT | 375 |
+| huggingface/diffusers | `c09288269f` | Apache-2.0 | 1060 |
+| fastapi/fastapi | `a11076c7e2` | MIT | 786 |
+
+Passages are modified only by chunking and whitespace normalisation. Every API result carries its source URL and licence.
