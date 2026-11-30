@@ -1,0 +1,134 @@
+{
+ "created": "2026-12-12",
+ "sources": [
+  {
+   "key": "transformers",
+   "repo": "huggingface/transformers",
+   "commit": "228fb4590c2bb124b01671631881fe1e2b120884",
+   "license": "Apache-2.0",
+   "topic": "llm",
+   "files": 790,
+   "passages": 2493
+  },
+  {
+   "key": "hf-course",
+   "repo": "huggingface/course",
+   "commit": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+   "license": "Apache-2.0",
+   "topic": "llm",
+   "files": 103,
+   "passages": 885
+  },
+  {
+   "key": "peft",
+   "repo": "huggingface/peft",
+   "commit": "4461435226634ddd12b788d5a28cad6cb0f9c412",
+   "license": "Apache-2.0",
+   "topic": "llm",
+   "files": 77,
+   "passages": 354
+  },
+  {
+   "key": "trl",
+   "repo": "huggingface/trl",
+   "commit": "ea6372eeb3a7c02cf68b624cb0e978700d1d8a16",
+   "license": "Apache-2.0",
+   "topic": "llm",
+   "files": 46,
+   "passages": 480
+  },
+  {
+   "key": "sklearn",
+   "repo": "scikit-learn/scikit-learn",
+   "commit": "d42ef1273969e650154eeb0239fe51b740c35e87",
+   "license": "BSD-3-Clause",
+   "topic": "ml",
+   "files": 66,
+   "passages": 744
+  },
+  {
+   "key": "ML-For-Beginners",
+   "repo": "microsoft/ML-For-Beginners",
+   "commit": "05bede7b2a785205f7667f83f91272f7320d06b8",
+   "license": "MIT",
+   "topic": "ml",
+   "files": 63,
+   "passages": 433
+  },
+  {
+   "key": "pytorch-tutorials",
+   "repo": "pytorch/tutorials",
+   "commit": "5277794075fd393cf24f139ac978f96bc06b5aa3",
+   "license": "BSD-3-Clause",
+   "topic": "dl",
+   "files": 39,
+   "passages": 241
+  },
+  {
+   "key": "ai-beginners",
+   "repo": "microsoft/AI-For-Beginners",
+   "commit": "fa365c0942d4822172aec0abcd03d98846a67ede",
+   "license": "MIT",
+   "topic": "dl",
+   "files": 50,
+   "passages": 240
+  },
+  {
+   "key": "sb3",
+   "repo": "DLR-RM/stable-baselines3",
+   "commit": "928637704bac7a3334a82c5f01b5f022d514384c",
+   "license": "MIT",
+   "topic": "rl",
+   "files": 31,
+   "passages": 147
+  },
+  {
+   "key": "gymnasium",
+   "repo": "Farama-Foundation/Gymnasium",
+   "commit": "87e6a07ddda432501f58c50c830cd0c6bb68f19b",
+   "license": "MIT",
+   "topic": "rl",
+   "files": 122,
+   "passages": 95
+  },
+  {
+   "key": "gen-ai-beginners",
+   "repo": "microsoft/generative-ai-for-beginners",
+   "commit": "0402ad36af1378cd1d226750e69ae3e5d27d4a36",
+   "license": "MIT",
+   "topic": "genai",
+   "files": 25,
+   "passages": 375
+  },
+  {
+   "key": "diffusers",
+   "repo": "huggingface/diffusers",
+   "commit": "c09288269fc9aa6902686dc29c38ef6af77c8d65",
+   "license": "Apache-2.0",
+   "topic": "genai",
+   "files": 317,
+   "passages": 1060
+  },
+  {
+   "key": "fastapi",
+   "repo": "fastapi/fastapi",
+   "commit": "a11076c7e22a1d756f3641e7e4a8d8b4b886b229",
+   "license": "MIT",
+   "topic": "serving",
+   "files": 137,
+   "passages": 786
+  }
+ ],
+ "dropped": {
+  "duplicate": 343,
+  "code": 476
+ },
+ "passages": 8333,
+ "words": 984393,
+ "docs": 1733,
+ "splits": {
+  "train": 1195,
+  "val": 188,
+  "test": 350
+ }
+}
