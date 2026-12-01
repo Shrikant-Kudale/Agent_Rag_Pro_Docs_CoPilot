@@ -1,0 +1,9 @@
+[policy] 1840 training states (1511 in-domain, 329 OOD) in 38s
+[policy] median latency ms {'BM25': np.float64(0.06), 'DENSE': np.float64(0.27), 'HYBRID': np.float64(0.33), 'RERANK': np.float64(4.89), 'PRF_RERANK': np.float64(5.31)}
+[policy] shrinkage m=1   CV mean reward 0.6275
+[policy] shrinkage m=3   CV mean reward 0.6275
+[policy] shrinkage m=10  CV mean reward 0.6275
+[policy] shrinkage m=30  CV mean reward 0.6275
+[policy] chose m = 30 | global mean reward per action {'BM25': np.float64(0.275), 'DENSE': np.float64(0.22), 'HYBRID': np.float64(0.269), 'RERANK': np.float64(0.251), 'PRF_RERANK': np.float64(0.233), 'ABSTAIN': np.float64(0.063)}
+[policy] action usage on training states: {'BM25': 814, 'DENSE': 17, 'HYBRID': 446, 'RERANK': 194, 'PRF_RERANK': 27, 'ABSTAIN': 342}
+[policy] saved
