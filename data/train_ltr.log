@@ -1,0 +1,18 @@
+[ltr] trained on 5000 queries, 200000 candidate rows; positives 6616
+   dense_rank      0.420
+   rrf             0.131
+   doc_bm25_rel    0.112
+   dense_gap       0.076
+   same_doc_cands  0.060
+   log_len         0.048
+   dense_cos       0.044
+   doc_dense_max   0.041
+   bm25_rank       0.029
+   bm25_gap        0.012
+   topic_support   0.009
+   idf_coverage    0.008
+   bm25_rel        0.006
+   coverage        0.003
+   in_both         0.000
+[ltr] val HYBRID   R@1 0.304 R@10 0.708 MRR 0.436 nDCG 0.457
+[ltr] val RERANK   R@1 0.309 R@10 0.678 MRR 0.427 nDCG 0.448
