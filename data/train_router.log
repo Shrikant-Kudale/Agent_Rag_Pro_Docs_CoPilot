@@ -1,0 +1,5 @@
+[router] classes ['dl', 'genai', 'llm', 'ml', 'ood', 'rl', 'serving'] | train rows 22087 | val acc (internal) 0.868
+[router] val topic accuracy 0.611 (n=1000)
+[router] OOD-test 'far': flagged OOD 0.440 (n=50)
+[router] OOD-test 'near': flagged OOD 0.325 (n=40)
+[router] in-domain val queries wrongly flagged OOD: 0.024
