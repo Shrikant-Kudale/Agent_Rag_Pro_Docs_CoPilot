@@ -1,0 +1,12 @@
+[dense] passages=8333 vocab=94659
+[dense] LSA init 6.0s
+[dense] supervised pairs=8602  ICT candidate passages=5624
+[dense] epoch 0 (LSA init)  val nDCG@10=0.386 R@1=0.257 R@10=0.597
+[dense] epoch  1 loss=1.745 val nDCG@10=0.398 R@1=0.274 R@10=0.622 (16s)
+[dense] epoch  2 loss=1.284 val nDCG@10=0.406 R@1=0.289 R@10=0.621 (15s)
+[dense] epoch  3 loss=1.074 val nDCG@10=0.394 R@1=0.262 R@10=0.623 (14s)
+[dense] epoch  4 loss=0.979 val nDCG@10=0.397 R@1=0.263 R@10=0.625 (14s)
+[dense] epoch  5 loss=0.960 val nDCG@10=0.395 R@1=0.257 R@10=0.623 (14s)
+[dense] early stop
+[dense] best epoch 2 val nDCG@10=0.406
+[dense] saved data/dense_params_c.npz
