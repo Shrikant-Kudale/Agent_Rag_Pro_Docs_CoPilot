@@ -1,0 +1,412 @@
+[
+{
+"qid": "author-2423",
+"text": "How do I choose which device the torchvision image processor runs on?",
+"gold_passage": 2423
+},
+{
+"qid": "author-846",
+"text": "How does vLLM figure out which model class to use for a Hugging Face model?",
+"gold_passage": 846
+},
+{
+"qid": "author-66",
+"text": "Which speculative decoding method works without a separate assistant model?",
+"gold_passage": 66
+},
+{
+"qid": "author-1318",
+"text": "What sizes does the Falcon language model come in?",
+"gold_passage": 1318
+},
+{
+"qid": "author-5215",
+"text": "How can I save a scikit-learn model so I can use it inside a web app?",
+"gold_passage": 5215
+},
+{
+"qid": "author-2450",
+"text": "How do I write a video processor that does not depend on torchvision?",
+"gold_passage": 2450
+},
+{
+"qid": "author-7035",
+"text": "How does the pipeline decide a block has converged before using all the inference steps?",
+"gold_passage": 7035
+},
+{
+"qid": "author-5924",
+"text": "Does Stable Baselines3 support MultiDiscrete spaces with multi-dimensional arrays?",
+"gold_passage": 5924
+},
+{
+"qid": "author-1979",
+"text": "Which BERT model is robust against typos and adversarial text in Chinese?",
+"gold_passage": 1979
+},
+{
+"qid": "author-4326",
+"text": "Which libraries compile scikit-learn models to C for embedded devices?",
+"gold_passage": 4326
+},
+{
+"qid": "author-5909",
+"text": "Why do I get different results on CPU and GPU even with the same random seed in PyTorch?",
+"gold_passage": 5909
+},
+{
+"qid": "author-3355",
+"text": "What does the number of generations setting control in GRPO?",
+"gold_passage": 3355
+},
+{
+"qid": "author-1584",
+"text": "How does LLaVA-NeXT improve the input image resolution compared to LLaVA?",
+"gold_passage": 1584
+},
+{
+"qid": "author-7370",
+"text": "What is the consistency decoder in diffusers used for?",
+"gold_passage": 7370
+},
+{
+"qid": "author-7940",
+"text": "How can I apply a dependency to every route in my FastAPI app?",
+"gold_passage": 7940
+},
+{
+"qid": "author-3310",
+"text": "What is a reward in reinforcement learning?",
+"gold_passage": 3310
+},
+{
+"qid": "author-7603",
+"text": "Is FastAPI fast compared with other Python frameworks?",
+"gold_passage": 7603
+},
+{
+"qid": "author-2589",
+"text": "What does inference mean for a large language model?",
+"gold_passage": 2589
+},
+{
+"qid": "author-4719",
+"text": "How is cosine similarity defined in scikit-learn?",
+"gold_passage": 4719
+},
+{
+"qid": "author-7881",
+"text": "Why does OpenAPI in FastAPI have an examples field alongside JSON Schema?",
+"gold_passage": 7881
+},
+{
+"qid": "author-3642",
+"text": "Why is converting an adapter to LoRA slow and how can torch.compile help?",
+"gold_passage": 3642
+},
+{
+"qid": "author-5551",
+"text": "What causes torch.compile to recompile over and over?",
+"gold_passage": 5551
+},
+{
+"qid": "author-6706",
+"text": "How can I customize the image size and placeholder token for the textual inversion dataset?",
+"gold_passage": 6706
+},
+{
+"qid": "author-8320",
+"text": "What are OAuth2 scopes and how are they used for permissions?",
+"gold_passage": 8320
+},
+{
+"qid": "author-2746",
+"text": "Why shouldn't I rely only on standard benchmarks to evaluate my LLM?",
+"gold_passage": 2746
+},
+{
+"qid": "author-107",
+"text": "What format do chat models expect for the messages of a conversation?",
+"gold_passage": 107
+},
+{
+"qid": "author-2891",
+"text": "Why write annotation guidelines before labeling a dataset as a team?",
+"gold_passage": 2891
+},
+{
+"qid": "author-4594",
+"text": "How does Gaussian process classification give predicted probabilities with an RBF kernel?",
+"gold_passage": 4594
+},
+{
+"qid": "author-3909",
+"text": "How do I train with several environments at once using GRPO?",
+"gold_passage": 3909
+},
+{
+"qid": "author-7958",
+"text": "How does the password flow keep the token in the frontend between pages?",
+"gold_passage": 7958
+},
+{
+"qid": "author-763",
+"text": "Which callback shows the tqdm progress bar during training?",
+"gold_passage": 763
+},
+{
+"qid": "author-3992",
+"text": "What dataset format does KTO training require?",
+"gold_passage": 3992
+},
+{
+"qid": "author-8210",
+"text": "Should I send binary data as base64 in JSON or as files in FastAPI?",
+"gold_passage": 8210
+},
+{
+"qid": "author-1183",
+"text": "What is disentangled attention in DeBERTa?",
+"gold_passage": 1183
+},
+{
+"qid": "author-144",
+"text": "Do I need to memorize the prompt format of every chat model?",
+"gold_passage": 144
+},
+{
+"qid": "author-8134",
+"text": "Why should I pin the version of FastAPI in my project?",
+"gold_passage": 8134
+},
+{
+"qid": "author-5876",
+"text": "How does PPO relate to A2C and TRPO?",
+"gold_passage": 5876
+},
+{
+"qid": "author-5601",
+"text": "How do I build a character-level RNN from scratch to classify words?",
+"gold_passage": 5601
+},
+{
+"qid": "author-5765",
+"text": "Can I run the lesson code in a dev container instead of installing Python myself?",
+"gold_passage": 5765
+},
+{
+"qid": "author-5390",
+"text": "What if a tutorial needs a newer PyTorch than Google Colab provides?",
+"gold_passage": 5390
+},
+{
+"qid": "author-8010",
+"text": "Which HTTP status code did FastAPI return for failed authentication before version 0.122?",
+"gold_passage": 8010
+},
+{
+"qid": "author-6603",
+"text": "How many input channels does UNet2DConditionModel take by default and what does inpainting need?",
+"gold_passage": 6603
+},
+{
+"qid": "author-7717",
+"text": "How do I make a group of cookie parameters optional in FastAPI?",
+"gold_passage": 7717
+},
+{
+"qid": "author-8244",
+"text": "How do I use function names as operationIds in my FastAPI app?",
+"gold_passage": 8244
+},
+{
+"qid": "author-7916",
+"text": "Where should I put the test file for a FastAPI application?",
+"gold_passage": 7916
+},
+{
+"qid": "author-4901",
+"text": "How does scikit-learn handle training data where some samples have no labels?",
+"gold_passage": 4901
+},
+{
+"qid": "author-7734",
+"text": "How do I convert a Pydantic model into a dictionary?",
+"gold_passage": 7734
+},
+{
+"qid": "author-5962",
+"text": "Which Python setup is recommended on Windows for these lessons?",
+"gold_passage": 5962
+},
+{
+"qid": "author-5625",
+"text": "How do I log an image grid to TensorBoard in PyTorch?",
+"gold_passage": 5625
+},
+{
+"qid": "author-6021",
+"text": "How are Gymnasium tutorials written and built?",
+"gold_passage": 6021
+},
+{
+"qid": "author-5836",
+"text": "What does the generator do in a GAN?",
+"gold_passage": 5836
+},
+{
+"qid": "author-5270",
+"text": "In what ways can an AI system be unfair to groups of people?",
+"gold_passage": 5270
+},
+{
+"qid": "author-5400",
+"text": "How does DistributedSampler split input data across processes?",
+"gold_passage": 5400
+},
+{
+"qid": "author-4642",
+"text": "When is kernel ridge regression faster than SVR?",
+"gold_passage": 4642
+},
+{
+"qid": "author-6025",
+"text": "How does the agent-environment loop work in reinforcement learning?",
+"gold_passage": 6025
+},
+{
+"qid": "author-4931",
+"text": "How can I use a custom kernel with an SVM classifier in scikit-learn?",
+"gold_passage": 4931
+},
+{
+"qid": "author-6082",
+"text": "Did mujoco 4.0 change simulation results of Gymnasium environments?",
+"gold_passage": 6082
+},
+{
+"qid": "author-4294",
+"text": "How can I donate to the scikit-learn project?",
+"gold_passage": 4294
+},
+{
+"qid": "author-5614",
+"text": "How do I use a custom out-of-tree backend with init_process_group?",
+"gold_passage": 5614
+},
+{
+"qid": "author-4801",
+"text": "Why are naive Bayes classifiers so fast to train?",
+"gold_passage": 4801
+},
+{
+"qid": "author-4996",
+"text": "Where should I report a problem I found in the lessons?",
+"gold_passage": 4996
+},
+{
+"qid": "author-5930",
+"text": "How do I train a Stable Baselines3 agent with dictionary observations?",
+"gold_passage": 5930
+},
+{
+"qid": "author-5981",
+"text": "What columns does the Stable Baselines3 monitor CSV file contain?",
+"gold_passage": 5981
+},
+{
+"qid": "author-5188",
+"text": "Which dataset is used for clustering music tastes in Nigeria?",
+"gold_passage": 5188
+},
+{
+"qid": "author-4970",
+"text": "Where can I get help when I am stuck learning machine learning?",
+"gold_passage": 4970
+},
+{
+"qid": "author-6670",
+"text": "Where can I find all the parameters of the diffusers training scripts?",
+"gold_passage": 6670
+},
+{
+"qid": "author-7525",
+"text": "What does Nunchaku fuse together to run faster?",
+"gold_passage": 7525
+},
+{
+"qid": "author-442",
+"text": "Which library fuses RMSNorm, RoPE and SwiGLU into single Triton kernels?",
+"gold_passage": 442
+},
+{
+"qid": "author-1222",
+"text": "How does DepthPro process an input image?",
+"gold_passage": 1222
+},
+{
+"qid": "author-1720",
+"text": "Which model is a low-latency streaming variant of Moonshine for speech recognition?",
+"gold_passage": 1720
+},
+{
+"qid": "author-2209",
+"text": "What input does Wav2Vec2-BERT use instead of the raw waveform?",
+"gold_passage": 2209
+},
+{
+"qid": "author-835",
+"text": "How do I make SGLang use the Transformers implementation of a model?",
+"gold_passage": 835
+},
+{
+"qid": "author-7296",
+"text": "Which Wan 2.1 models are supported in Diffusers?",
+"gold_passage": 7296
+},
+{
+"qid": "author-4027",
+"text": "Which models were used to validate the online DPO implementation?",
+"gold_passage": 4027
+},
+{
+"qid": "author-1793",
+"text": "How does the Nougat model turn an image into text?",
+"gold_passage": 1793
+},
+{
+"qid": "author-4235",
+"text": "What kinds of data transformations does scikit-learn offer?",
+"gold_passage": 4235
+},
+{
+"qid": "author-6915",
+"text": "Which scheduler is the inverted version of DPM-Solver?",
+"gold_passage": 6915
+},
+{
+"qid": "author-7202",
+"text": "Is the Mochi 1 video model fully released?",
+"gold_passage": 7202
+},
+{
+"qid": "author-2162",
+"text": "How long a recording can VibeVoice ASR transcribe in one go?",
+"gold_passage": 2162
+},
+{
+"qid": "author-2256",
+"text": "How does xLSTM address the limitations of LSTMs?",
+"gold_passage": 2256
+},
+{
+"qid": "author-7398",
+"text": "How much smaller and faster is Sana-0.6B compared to Flux-12B?",
+"gold_passage": 7398
+},
+{
+"qid": "author-5859",
+"text": "How many annotated heads does the Hollywood Heads dataset contain?",
+"gold_passage": 5859
+}
+]
