@@ -1,0 +1,122 @@
+[
+ {
+  "de": "Wie funktioniert die Quantisierung von Sprachmodellen?",
+  "en": "how does quantization of language models work"
+ },
+ {
+  "de": "Wie kann ich ein Modell feinabstimmen?",
+  "en": "how can I fine-tune a model"
+ },
+ {
+  "de": "Was ist Überanpassung und wie vermeide ich sie?",
+  "en": "what is overfitting and how do I avoid it"
+ },
+ {
+  "de": "Was ist der Unterschied zwischen Klassifikation und Regression?",
+  "en": "what is the difference between classification and regression"
+ },
+ {
+  "de": "Wie lade ich einen Datensatz?",
+  "en": "how do I load a dataset"
+ },
+ {
+  "de": "Wie funktioniert Aufmerksamkeit in neuronalen Netzen?",
+  "en": "how does attention work in neural networks"
+ },
+ {
+  "de": "Wie stelle ich die Lernrate ein?",
+  "en": "how do I set the learning rate"
+ },
+ {
+  "de": "Was ist eine Verlustfunktion?",
+  "en": "what is a loss function"
+ },
+ {
+  "de": "Wie funktioniert Kreuzvalidierung?",
+  "en": "how does cross-validation work"
+ },
+ {
+  "de": "Wie trainiere ich ein Modell mit mehreren Grafikkarten?",
+  "en": "how do I train a model on multiple gpu"
+ },
+ {
+  "de": "Was ist ein Entscheidungsbaum?",
+  "en": "what is a decision tree"
+ },
+ {
+  "de": "Wie funktioniert ein Zufallswald?",
+  "en": "how does a random forest work"
+ },
+ {
+  "de": "Wie bewerte ich ein Modell mit Metriken?",
+  "en": "how do I evaluate a model with metrics"
+ },
+ {
+  "de": "Wie funktioniert verstärkendes Lernen mit einer Belohnung?",
+  "en": "how does reinforcement learning with a reward work"
+ },
+ {
+  "de": "Was ist eine Umgebung im verstärkenden Lernen?",
+  "en": "what is an environment in reinforcement learning"
+ },
+ {
+  "de": "Wie funktioniert die Tokenisierung?",
+  "en": "how does tokenization work"
+ },
+ {
+  "de": "Was sind Einbettungen?",
+  "en": "what are embeddings"
+ },
+ {
+  "de": "Wie funktioniert ein Diffusionsmodell zur Bilderzeugung?",
+  "en": "how does a diffusion model for image generation work"
+ },
+ {
+  "de": "Wie beschleunige ich die Textgenerierung?",
+  "en": "how do I speed up text generation"
+ },
+ {
+  "de": "Wie funktioniert abrufgestützte Textgenerierung?",
+  "en": "how does retrieval-augmented text generation work"
+ },
+ {
+  "de": "Wie reduziere ich den Speicher beim Training?",
+  "en": "how do I reduce memory during training"
+ },
+ {
+  "de": "Wie speichere ich ein Modell?",
+  "en": "how do I save a model"
+ },
+ {
+  "de": "Was bedeutet Gradientenabstieg?",
+  "en": "what is gradient descent"
+ },
+ {
+  "de": "Wie wähle ich die Stapelgröße?",
+  "en": "how do I choose the batch size"
+ },
+ {
+  "de": "Wie funktioniert die Bereitstellung eines Modells über eine Schnittstelle?",
+  "en": "how does deployment of a model via an api work"
+ },
+ {
+  "de": "Was ist Unteranpassung?",
+  "en": "what is underfitting"
+ },
+ {
+  "de": "Wie verwende ich Merkmale für die Vorhersage?",
+  "en": "how do I use features for prediction"
+ },
+ {
+  "de": "Wie funktioniert eine Strategie im verstärkenden Lernen?",
+  "en": "how does a policy in reinforcement learning work"
+ },
+ {
+  "de": "Wie führe ich ein Modell auf der Grafikkarte aus?",
+  "en": "how do I run a model on the gpu"
+ },
+ {
+  "de": "Wie lade ich ein Modell hoch?",
+  "en": "how do I upload a model"
+ }
+]
