@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentRAG-Pro · policy-routed retrieval over open ML docs</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="wrap"><h1>AgentRAG<span>-Pro</span></h1><p class="sub">A reinforcement-learned policy picks the retrieval tool per query — or abstains. Auditable, privacy-first, EU-region.</p></div></header>
+<main class="wrap">
+ <form id="f" autocomplete="off">
+  <input id="q" type="text" maxlength="500" placeholder="Ask about transformers, LoRA, scikit-learn, RL, diffusion, FastAPI…  (Deutsch geht auch)" aria-label="Query" required>
+  <button id="go" type="submit">Search</button>
+ </form>
+ <div class="opts"><label><input type="checkbox" id="llm"> grounded LLM answer <small>(needs LLM_* env on server)</small></label>
+  <label><input type="checkbox" id="live"> live retrieval <small>(needs LIVE_SOURCES)</small></label>
+  <label>API key <input id="key" type="password" placeholder="only if the server requires one" autocomplete="off"></label></div>
+ <div id="ex">Try: <a href="#">How do I fine-tune a model with LoRA?</a> · <a href="#">What does the discount factor gamma do in reinforcement learning?</a> · <a href="#">Wie funktioniert die Quantisierung von Sprachmodellen?</a> · <a href="#">what is the capital of australia</a></div>
+ <section id="out" hidden>
+  <div id="decision" class="card"></div>
+  <div id="answer" class="card"></div>
+  <div id="results"></div>
+ </section>
+ <section class="card" id="model"><h2>Model &amp; honest numbers</h2><div id="modelbody">loading…</div></section>
+</main>
+<footer class="wrap">Open-licensed sources only (Apache-2.0 / MIT / BSD-3). Queries are PII-redacted and never stored; audit logs hold a keyed hash only. <a href="/api/openapi.json">OpenAPI</a> · <a href="/api/metrics">metrics</a> · <a href="/api/ready">ready</a></footer>
+<script src="/app.js"></script></body></html>
